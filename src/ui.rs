@@ -42,9 +42,9 @@ impl Widget for ChordsWidget<'_> {
         let chunks = Layout::default()
             .direction(Direction::Vertical)
             .constraints([
-                Constraint::Length(8), // 1. Top Part: BigText (Tekući akord)
-                Constraint::Length(6), // 2. Middle Part: Klizači za podešavanja
-                Constraint::Min(3),    // 3. Bottom Part: Istorija akorda
+                Constraint::Length(8), // 1. Top Part: BigText - Currecnt chord
+                Constraint::Length(6), // 2. Middle Part: Settings sliders
+                Constraint::Min(3),    // 3. Bottom Part: Chords history
             ])
             .split(inner);
 
